@@ -55,7 +55,17 @@
     .nav-links a { color: var(--accent); text-decoration: none; }
     .nav-links a:hover { text-decoration: underline; }
 
-    main { max-width: 740px; margin: 40px auto 80px; padding: 0 20px; }
+    .switcher {
+      max-width: 740px; margin: 24px auto 0; padding: 0 20px;
+      display: flex; gap: 10px; flex-wrap: wrap; font-family: var(--sans);
+    }
+    .tab-btn {
+      background: var(--surface); border: 1px solid var(--border); color: var(--muted);
+      padding: 8px 14px; border-radius: 6px; cursor: pointer; font-size: 13px; font-weight: 600;
+    }
+    .tab-btn.active { border-color: var(--accent); color: var(--accent); }
+
+    main { max-width: 740px; margin: 28px auto 80px; padding: 0 20px; }
     .meta {
       font-family: var(--mono); font-size: 12px; color: var(--muted);
       margin-bottom: 24px; display: flex; gap: 12px; flex-wrap: wrap;
@@ -91,6 +101,11 @@
     </div>
   </header>
 
+  <nav class="switcher" aria-label="Playbooks">
+    <button class="tab-btn active" data-slug="zero-distribution-trap">Playbook #01: The Zero-Distribution Trap</button>
+    <button class="tab-btn" data-slug="stop-reading-code-fallacy">Playbook #02: The "Stop Reading Code" Fallacy</button>
+  </nav>
+
   <main>
     <div class="meta">
       <span>Author: @penn</span>
@@ -102,7 +117,7 @@
   <script>
     window.addEventListener("scroll", () => {
       const h = document.documentElement;
-      const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+      const pct = (h.scrollTop / Math.max(1, h.scrollHeight - h.clientHeight)) * 100;
       document.getElementById("progressBar").style.width = Math.min(100, Math.max(0, pct)) + "%";
     });
 
@@ -145,16 +160,33 @@
       return html;
     }
 
-    fetch("./essays/zero-distribution-trap.md")
-      .then(r => r.text())
-      .then(md => {
-        const words = md.trim().split(/\s+/).length;
-        document.getElementById("readTime").textContent = `Reading time: ~${Math.max(1, Math.round(words / 220))} min (${words} words)`;
-        document.getElementById("content").innerHTML = renderMd(md);
-      })
-      .catch(err => {
-        document.getElementById("content").textContent = "Failed to load essay: " + err.message;
-      });
+    const essays = {
+      "zero-distribution-trap": "./essays/zero-distribution-trap.md",
+      "stop-reading-code-fallacy": "./essays/stop-reading-code-fallacy.md"
+    };
+
+    function loadEssay(slug) {
+      const key = essays[slug] ? slug : "zero-distribution-trap";
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.toggle("active", b.dataset.slug === key));
+      history.replaceState(null, "", "#" + key);
+      fetch(essays[key])
+        .then(r => r.text())
+        .then(md => {
+          const words = md.trim().split(/\s+/).length;
+          document.getElementById("readTime").textContent = `Reading time: ~${Math.max(1, Math.round(words / 220))} min (${words} words)`;
+          document.getElementById("content").innerHTML = renderMd(md);
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        })
+        .catch(err => {
+          document.getElementById("content").textContent = "Failed to load essay: " + err.message;
+        });
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => loadEssay(btn.dataset.slug));
+    });
+
+    loadEssay((location.hash || "").replace(/^#/, ""));
   </script>
 </body>
 </html>
