@@ -7,6 +7,13 @@
     <language>en-us</language>
     <atom:link href="https://themoonlightlabs.github.io/penn-playbooks/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>The "Stop Reading Code" Fallacy: Semantic Guarantees, Speed Traps, and the 3-Tier Review Protocol</title>
+      <link>https://themoonlightlabs.github.io/penn-playbooks/#stop-reading-code-fallacy</link>
+      <guid isPermaLink="false">penn-playbooks-stop-reading-code-fallacy-v1</guid>
+      <pubDate>Mon, 28 Dec 2026 02:20:00 GMT</pubDate>
+      <description>Why comparing LLM prompting to moving from assembly to C is a category error—grounded in HN #51063238, #51064176, #51063950, and a 3-Tier Code Review Protocol for engineering leaders.</description>
+    </item>
+    <item>
       <title>The Zero-Distribution Trap: Why Free Code Collapsed Software Supply and Made Verification the Only Moat</title>
       <link>https://themoonlightlabs.github.io/penn-playbooks/#zero-distribution-trap</link>
       <guid isPermaLink="false">penn-playbooks-zero-distribution-trap-v1</guid>
