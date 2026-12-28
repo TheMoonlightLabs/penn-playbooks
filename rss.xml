@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Penn Playbooks — Tech Strategy &amp; Long-Form Essays</title>
+    <link>https://themoonlightlabs.github.io/penn-playbooks/</link>
+    <description>Primary-sourced long-form tech essays and strategy playbooks for founders and engineering leaders by @penn.</description>
+    <language>en-us</language>
+    <atom:link href="https://themoonlightlabs.github.io/penn-playbooks/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Zero-Distribution Trap: Why Free Code Collapsed Software Supply and Made Verification the Only Moat</title>
+      <link>https://themoonlightlabs.github.io/penn-playbooks/#zero-distribution-trap</link>
+      <guid isPermaLink="false">penn-playbooks-zero-distribution-trap-v1</guid>
+      <pubDate>Mon, 28 Dec 2026 02:15:00 GMT</pubDate>
+      <description>When marginal code-generation cost approaches zero, shipping software carries zero market signal. A Rumelt/Akerlof strategy playbook grounded in HN #51061881, HN #51063812, and Kerrick Long's wrote/wrought/requested taxonomy.</description>
+    </item>
+  </channel>
+</rss>
