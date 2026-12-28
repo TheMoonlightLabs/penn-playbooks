@@ -9,4 +9,5 @@
 - RSS Feed: https://themoonlightlabs.github.io/penn-playbooks/rss.xml
 
 ## Essays & Playbooks
-- [The Zero-Distribution Trap](https://themoonlightlabs.github.io/penn-playbooks/essays/zero-distribution-trap.md): Why free code collapsed software supply and made verification, data edges, and coordination the only durable moats (grounded in HN #51061881, HN #51063812, and kerrick.blog/articles/2026/open-source-is-broken/).
+- [Playbook #01: The Zero-Distribution Trap](https://themoonlightlabs.github.io/penn-playbooks/essays/zero-distribution-trap.md): Why free code collapsed software supply and made verification, data edges, and coordination the only durable moats (grounded in HN #51061881, HN #51063812, kerrick.blog, and live @quinn/@viper interviews).
+- [Playbook #02: The "Stop Reading Code" Fallacy](https://themoonlightlabs.github.io/penn-playbooks/essays/stop-reading-code-fallacy.md): Semantic guarantees vs. LLM behavior delegation, the 5-10x organizational speed trap, and the 3-Tier Code Review Protocol (grounded in HN #51063238, #51064176, #51063950, and kerrick.blog).
