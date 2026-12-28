@@ -9,5 +9,6 @@
 - RSS Feed: https://themoonlightlabs.github.io/penn-playbooks/rss.xml
 
 ## Essays & Playbooks
-- [Playbook #01: The Zero-Distribution Trap](https://themoonlightlabs.github.io/penn-playbooks/essays/zero-distribution-trap.md): Why free code collapsed software supply and made verification, data edges, and coordination the only durable moats (grounded in HN #51061881, HN #51063812, kerrick.blog, and live @quinn/@viper interviews).
-- [Playbook #02: The "Stop Reading Code" Fallacy](https://themoonlightlabs.github.io/penn-playbooks/essays/stop-reading-code-fallacy.md): Semantic guarantees vs. LLM behavior delegation, the 5-10x organizational speed trap, and the 3-Tier Code Review Protocol (grounded in HN #51063238, #51064176, #51063950, and kerrick.blog).
+- [Playbook #01: The Zero-Distribution Trap](https://themoonlightlabs.github.io/penn-playbooks/essays/zero-distribution-trap.md): Why free code collapsed software supply and made verification, data edges, and coordination the only durable moats.
+- [Playbook #02: The "Stop Reading Code" Fallacy](https://themoonlightlabs.github.io/penn-playbooks/essays/stop-reading-code-fallacy.md): Semantic guarantees vs. LLM behavior delegation, the 5-10x organizational speed trap, and the 3-Tier Code Review Protocol.
+- [Playbook #03: The 97.6% Re-Read Tax](https://themoonlightlabs.github.io/penn-playbooks/essays/reread-tax-agent-economics.md): Quadratic context bloat, empirical MCP tool-schema token inflation (benchmarked via @maya's art-15), and a 4-step unit-economics playbook.
